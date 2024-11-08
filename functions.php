@@ -406,14 +406,13 @@ add_action( 'acf/include_fields', function() {
 
 /**************************************
 * include our custom shortcodes 
-* (zillow shortcodes no longer used)
 ***************************************/
-/*
+
 $scpath = get_stylesheet_directory() . '/custom_shortcodes.php';
 include($scpath);
 
-add_shortcode( 'zillow_reviews', 'sc_zillow_reviews' );
-*/
+//add_shortcode( 'zillow_reviews', 'sc_zillow_reviews' );
+
 
 /**************************************
 * END CUSTOM CODE FROM DEE WEB DESIGN
