@@ -10,152 +10,25 @@
 
 /*****Add any custom CSS below this line*****/
 
+/* Global Styles */
+/***************************************************
+* styles for inline buttons
+* add the pa-inline-buttons class to the column that contains the buttons
+*  which you would like to place side by side 
+* this is used on the agent profiel pages
+* reference: https://www.peeayecreative.com/how-to-place-two-divi-buttons-side-by-side-in-the-same-column/
+*****************************************************/
+/* place button modules next to each other in the same column */
+.pa-inline-buttons .et_pb_button_module_wrapper {
+  display: inline-block;
+}
+/* center the buttons */
+.pa-inline-buttons {
+  text-align: center !important;
+}
+
+
+
 /*************************************
-styles for custom agent profile pages
+styles exclusively for custom agent profile pages
 *************************************/
-.agent_details .bio img.wp-post-image {
-    width: 100%;
-  }
-  .agent_details h1{
-    margin-bottom: 0;
-    border-bottom: 2px solid #70798D;
-    color: #AF232C;
-  }
-  .agent_details .section {
-    border-bottom: 1px solid #E5E5E5;
-    padding-bottom: 2em;
-    margin-bottom: 2em;
-  }
-  
-  .zillow {
-    width: 100vw;
-    position: relative;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
-  }
-  
-  .zillow ul.reviews {
-    padding: 0;
-    list-style-type: none;
-  }
-  
-  .zillow ul.reviews li {
-    list-style-type: none;
-    margin-bottom: 1em;
-    padding: 2%;
-    border: 1px solid #ccc;
-  }
-  
-  .zillow .star:before {
-    font-family: FontAwesome;
-    content: "\f005";
-    color: #AF232C;
-    font-size: 150%;
-  }
-  .zillow_credit {
-    text-align: center;
-    color: #aaa;
-  }
-  .zillow_credit a {
-    color: #aaa;
-  }
-  .zillow_credit a:hover {
-    text-decoration: underline;
-  }
-  .buttons {
-    text-align: center;
-  }
-  
-  .agent_listings .ihf-grid-result {
-    width: 100%;
-  }
-  
-  .agent_listings #ihf-main-container.ihf-color-scheme-red .title-bar-1 {
-    background-color: #32364D;
-    border-color: #32364D;
-  }
-  
-  /*.agent_listings_section .ihf-grid-result:nth-of-type(1n+4) {
-    display: none;
-  }*/
-  
-  a.btn {
-    text-transform: uppercase;
-    text-decoration: none;
-    padding: 1em 2em;
-    border-radius: 3px;
-    line-height: 1em;
-    background-color: #a0252e;
-    color: #fff;
-    display: block;
-    margin-bottom: 1em;
-    transition: .5s ease;
-  }
-  
-  a.btn:hover {
-    background-color: #841f26;
-  }
-  
-  h2 .phone a{
-    padding: .5em;
-    background-color: #A0252E;
-    color: #fff;
-    font-size: 75%;
-    border-radius: 3px;
-    display: block;
-    margin-top: 1em;
-    text-align: center;
-  }
-  
-  @media (min-width: 450px) {
-    .agent_details .bio img.wp-post-image {
-      float: left;
-      max-width: 250px;
-      margin-right: 1.5em;
-    }
-  
-    .zillow_credit {
-      text-align: initial;
-    }
-    .zillow_credit .left{
-      float: left;
-    }
-    .zillow_credit .right{
-      float: right;
-    }
-    .buttons a.btn {
-      margin-right: 1em;
-      display: inline-block;
-      margin-bottom: initial;
-    }
-    .buttons a.btn:last-child {
-      margin-right: 0;
-    }
-  
-    h2 .phone {
-      float:right;
-    }
-    h2 .agentHeader {
-      float:left;
-    }
-    .clear {
-      clear:both;
-    }
-    h2 .phone a {
-      padding: initial;
-      background-color: initial;
-      color: #A0252E;
-      font-size: 1em;
-      border-radius: none;
-      display: initial;
-      margin-top: initial;
-      text-align: initial;
-    }
-  
-    .agent_listings_section .ihf-grid-result {
-      width: initial;
-    }
-  
-  }
