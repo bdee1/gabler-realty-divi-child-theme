@@ -13,6 +13,7 @@
 /*************************************
 styles for custom agent profile pages
 *************************************/
+/*
 .agent_details .bio img.wp-post-image {
     width: 100%;
   }
@@ -76,10 +77,6 @@ styles for custom agent profile pages
     background-color: #32364D;
     border-color: #32364D;
   }
-  
-  /*.agent_listings_section .ihf-grid-result:nth-of-type(1n+4) {
-    display: none;
-  }*/
   
   a.btn {
     text-transform: uppercase;
@@ -159,3 +156,4 @@ styles for custom agent profile pages
     }
   
   }
+*/
