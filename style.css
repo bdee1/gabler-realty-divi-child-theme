@@ -10,8 +10,28 @@
 
 /*****Add any custom CSS below this line*****/
 
+/* Global Styles */
+/***************************************************
+* styles for inline buttons
+* add the pa-inline-buttons class to the column that contains the buttons
+*  which you would like to place side by side 
+* this is used on the agent profiel pages
+* reference: https://www.peeayecreative.com/how-to-place-two-divi-buttons-side-by-side-in-the-same-column/
+*****************************************************/
+/* place button modules next to each other in the same column */
+.pa-inline-buttons .et_pb_button_module_wrapper {
+  display: inline-block;
+}
+
+/* center the buttons */
+.pa-inline-buttons {
+  text-align: center !important;
+}
+
+
+
 /*************************************
-styles for custom agent profile pages
+styles exclusively for custom agent profile pages
 *************************************/
 /*
 .agent_details .bio img.wp-post-image {

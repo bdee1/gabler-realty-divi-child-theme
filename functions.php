@@ -441,6 +441,8 @@ include($scpath);
 
 //add_shortcode( 'zillow_reviews', 'sc_zillow_reviews' );
 
+//add_shortcode( 'zillow_reviews', 'sc_zillow_reviews' );
+
 
 /**************************************
  * END CUSTOM CODE FROM DEE WEB DESIGN
