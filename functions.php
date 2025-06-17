@@ -90,7 +90,7 @@ add_action('acf/include_fields', function () {
 
 	acf_add_local_field_group(array(
 		'key' => 'group_5a90cc3508e48',
-		'title' => 'Agent Fields',
+		'title' => 'Agent Fields - For Reference Only - Real Fields are in theme files',
 		'fields' => array(
 			array(
 				'key' => 'field_5a90cd8d71b9a',
@@ -243,9 +243,7 @@ add_action('acf/include_fields', function () {
 					'mine' => 'My Listings',
 					'featured' => 'Featured (All Agents)',
 				),
-				'default_value' => array(
-					0 => 'mine',
-				),
+				'default_value' => 'mine',
 				'allow_null' => 0,
 				'multiple' => 0,
 				'ui' => 0,
@@ -285,9 +283,7 @@ add_action('acf/include_fields', function () {
 					'ln' => 'Listing Number',
 					'rn' => 'Random',
 				),
-				'default_value' => array(
-					0 => 'rn',
-				),
+				'default_value' => 'rn',
 				'allow_null' => 0,
 				'multiple' => 0,
 				'ui' => 0,
@@ -408,6 +404,78 @@ add_action('acf/include_fields', function () {
 				'allow_in_bindings' => 0,
 				'preview_size' => 'medium',
 			),
+			array(
+				'key' => 'field_684734bc79c7d',
+				'label' => 'Facebook url',
+				'name' => 'facebook_url',
+				'aria-label' => '',
+				'type' => 'url',
+				'instructions' => '',
+				'required' => 0,
+				'conditional_logic' => 0,
+				'wrapper' => array(
+					'width' => '',
+					'class' => '',
+					'id' => '',
+				),
+				'default_value' => '',
+				'allow_in_bindings' => 1,
+				'placeholder' => '',
+			),
+			array(
+				'key' => 'field_6851edd0350b1',
+				'label' => 'Instagram url',
+				'name' => 'instagram_url',
+				'aria-label' => '',
+				'type' => 'url',
+				'instructions' => '',
+				'required' => 0,
+				'conditional_logic' => 0,
+				'wrapper' => array(
+					'width' => '',
+					'class' => '',
+					'id' => '',
+				),
+				'default_value' => '',
+				'allow_in_bindings' => 1,
+				'placeholder' => '',
+			),
+			array(
+				'key' => 'field_6851edf2350b2',
+				'label' => 'LinkedIn url',
+				'name' => 'linkedin_url',
+				'aria-label' => '',
+				'type' => 'url',
+				'instructions' => '',
+				'required' => 0,
+				'conditional_logic' => 0,
+				'wrapper' => array(
+					'width' => '',
+					'class' => '',
+					'id' => '',
+				),
+				'default_value' => '',
+				'allow_in_bindings' => 0,
+				'placeholder' => '',
+			),
+			array(
+				'key' => 'field_6851ef249ead8',
+				'label' => 'YouTube url',
+				'name' => 'youtube_url',
+				'aria-label' => '',
+				'type' => 'url',
+				'instructions' => '',
+				'required' => 0,
+				'conditional_logic' => 0,
+				'wrapper' => array(
+					'width' => '',
+					'class' => '',
+					'id' => '',
+				),
+				'default_value' => '',
+				'allow_in_bindings' => 0,
+				'placeholder' => '',
+			),
 		),
 		'location' => array(
 			array(
@@ -426,9 +494,11 @@ add_action('acf/include_fields', function () {
 		'hide_on_screen' => '',
 		'active' => true,
 		'description' => '',
-		'show_in_rest' => false,
+		'show_in_rest' => 0,
 	));
 });
+
+
 
 
 
