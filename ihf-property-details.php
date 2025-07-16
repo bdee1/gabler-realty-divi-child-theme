@@ -28,7 +28,15 @@ $is_page_builder_used = et_pb_is_pagebuilder_used(get_the_ID());
 
                         <?php if (! $is_page_builder_used) : ?>
 
-                            <h1 class="entry-title main_title ihf-dwd-listing-title"><?php the_title(); ?></h1>
+
+                            <?php
+                            // the IHF property address comes back in all caps
+                            // Filter it through UCWords to fix the letter case
+                            // ALso make an exception for NY since the state abbreviation shoudl be all caps.
+                            $myTitle = ucwords(strtolower(get_the_title()));
+                            $myTitle = str_replace(' Ny ', ' NY ', $myTitle); // Add more replacements if needed
+                            ?>
+                            <h1 class="entry-title main_title ihf-dwd-listing-title"><?php echo $myTitle; ?></h1>
                             <?php
                             $thumb = '';
 
